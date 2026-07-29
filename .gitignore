@@ -1,0 +1,16 @@
+# Build output
+/build/
+
+# Test and coverage artifacts
+*.test
+coverage.out
+
+# Distribution
+maze_dist.tar.gz
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
